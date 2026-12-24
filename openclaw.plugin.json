@@ -10,6 +10,16 @@
         "type": "string",
         "default": "http://localhost:3000",
         "description": "KnowFlow API base URL"
+      },
+      "retrievalApiKey": {
+        "type": "string",
+        "default": "",
+        "description": "Bearer token for POST /api/v1/retrieval (optional; falls back to KNOWFLOW_RETRIEVAL_API_KEY)"
+      },
+      "knowledgeId": {
+        "type": "string",
+        "default": "",
+        "description": "Default knowledge_id for POST /api/v1/retrieval (optional; falls back to KNOWFLOW_KNOWLEDGE_ID)"
       }
     }
   }
